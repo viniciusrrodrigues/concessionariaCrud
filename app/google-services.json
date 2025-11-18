@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "29010893444",
+    "project_id": "concessionaria-71d77",
+    "storage_bucket": "concessionaria-71d77.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:29010893444:android:8f6cc86f283fe9335740d1",
+        "android_client_info": {
+          "package_name": "com.example.appcrudfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgxPD31riLi97h-DXKhdjo6YvJJ7f5mhY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
